@@ -5,11 +5,13 @@
 
 Worst case time-complexity: Θ(1) 
 
+***
 ## `Node* uncle() const`
 ### _Returns the parent's sibling, or nullptr if there is no grandparent._
 
 Worst case time-complexity: Θ(1) 
 
+***
 ## `Node* sibling() const`
 ### _Returns the other child of this node's parent, or nullptr if there is none._
 
