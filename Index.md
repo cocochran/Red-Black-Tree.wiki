@@ -1,3 +1,3 @@
 # Red-Black Tree
-* [RedBlackTree](/RedBlackTree)
-* Node
+* [RedBlackTree](/cocochran/Red-Black-Tree/wiki/RedBlackTree)
+* [Node](/cocochran/Red-Black-Tree/wiki/Node)
