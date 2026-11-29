@@ -38,6 +38,8 @@ Worst case time-complexity: **Θ(log n)**, where n is the number of nodes in the
 
 This is because it allocates a node in constant time, then calls insert(Node<T>*), which takes Θ(log n).
 
+This is an equivalent performance to an AVL Tree.
+
 ***
 ## `RedBlackTree()`
 
@@ -99,6 +101,8 @@ This is because it calls remove(Node<T>*&) on a child of the root until only the
 Worst case time-complexity: **Θ(log n)**, where n is the number of nodes in the tree.
 
 This is because find and remove(Node<T>*&) each take Θ(log n).
+
+This is an equivalent performance to an AVL Tree.
 
 ***
 ## `int size()`
