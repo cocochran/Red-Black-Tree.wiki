@@ -17,7 +17,9 @@ This is because it will recurse over every node, performing constant time operat
 
 Counts the nodes in a subtree.
 
-Worst case time-complexity: **Θ(n)**, where n is the number of nodes in the subtree. As it will recurse over every node, performing constant time operations.  
+Worst case time-complexity: **Θ(n)**, where n is the number of nodes in the subtree. 
+
+This is because it will recurse over every node, performing constant time operations.  
 
 ***
 ## `Node<T>* find(Node<T>* root, T data)`
