@@ -1,19 +1,19 @@
 ## `T data`
 
-Data the node holds, where the type [T](https://en.cppreference.com/cpp/language/templates) is a template type.
+### _Data the node holds, where the type T is a template type._
 
 ## `Color color`
 
-The color of the node, utilized for balancing the red-black tree.
+### _The color of the node, utilized for balancing the red-black tree._
 
 ## `Node* left`
 
-A pointer to the left child of the node, [nullptr](https://en.cppreference.com/cpp/language/nullptr) when not present.
+### _A pointer to the left child of the node, nullptr when not present._
 
 ## `Node* right`
 
-A pointer to the right child of the node, [nullptr](https://en.cppreference.com/cpp/language/nullptr) when not present.
+### _A pointer to the right child of the node, nullptr when not present._
 
 ## `Node* parent`
 
-A pointer to the parent of the node, [nullptr](https://en.cppreference.com/cpp/language/nullptr) when not present.
+### _A pointer to the parent of the node, nullptr when not present._
